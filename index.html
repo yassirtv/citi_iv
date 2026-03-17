@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- This site is optimized with the Yoast SEO Premium plugin v21.1 (Yoast SEO v22.5) - https://yoast.com/wordpress/plugins/seo/ -->
+     </script>
+  <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <link href="https://l.top4top.io/p_3465i3ww21.png" rel="shortcut icon" type="image/ico"/>
+  <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+  <!-- This site is optimized with the Yoast SEO Premium plugin v21.1 (Yoast SEO v22.5) - https://yoast.com/wordpress/plugins/seo/ -->
+    <title>CitizenIV - GTA IV Multiplayer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #1a73e8;
+            --primary-dark: #0d47a1;
+            --secondary: #3498db;
+            --accent: #2c3e50;
+            --dark: #121212;
+            --darker: #0a0a0a;
+            --light: #f5f5f5;
+            --gray: #2d2d2d;
+            --gray-light: #3a3a3a;
+            --gray-lighter: #4a4a4a;
+            --text-light: #e0e0e0;
+            --text-gray: #b0b0b0;
+        }
+
+        body {
+            background-color: var(--darker);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(13, 71, 161, 0.05) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(52, 152, 219, 0.05) 0%, transparent 20%);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: rgba(10, 10, 10, 0.95);
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-image {
+            height: 40px;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--light);
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+
+        .logo-MAROC {
+            color:#FF0000;
+            font-weight: 900;
+            font-size: 2.2rem;
+            margin-left: 2px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            position: relative;
+            padding: 5px 0;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--secondary);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background: var(--secondary);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        nav a.active {
+            color: var(--secondary);
+        }
+
+        nav a.active::after {
+            width: 100%;
+        }
+
+        .download-btn {
+            background: linear-gradient(45deg, var(--primary), var(--primary-dark));
+            color: white;
+            padding: 10px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(26, 115, 232, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: 80px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                linear-gradient(rgba(10, 10, 10, 0.9), rgba(13, 71, 161, 0.3)),
+                url('https://c.top4top.io/p_3464f85701.png');
+            background-size: cover;
+            background-position: center;
+            z-index: -1;
+        }
+
+        .hero-content {
+            max-width: 700px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            color: var(--secondary);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: var(--text-gray);
+            max-width: 600px;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--light);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(26, 115, 232, 0.2);
+        }
+
+        /* Page Content */
+        .page-content {
+            min-height: calc(100vh - 300px);
+            padding: 100px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--secondary);
+            display: inline-block;
+        }
+
+        .section-title p {
+            color: var(--text-gray);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Features Page */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: var(--gray);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--secondary);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        /* Download Page */
+        .download-steps {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 50px 0;
+            flex-wrap: wrap;
+        }
+
+        .step {
+            background: var(--gray);
+            border-radius: 15px;
+            padding: 25px;
+            width: 200px;
+            border: 1px solid var(--secondary);
+        }
+
+        .step-number {
+            background: var(--secondary);
+            color: var(--dark);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin: 0 auto 20px;
+        }
+
+        .download-version {
+            background: rgba(26, 115, 232, 0.1);
+            border: 1px solid var(--primary);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 40px auto;
+            max-width: 600px;
+        }
+
+        .version-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        /* About Page */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-image {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            position: relative;
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, rgba(26, 115, 232, 0.3), rgba(52, 152, 219, 0.3));
+            z-index: 1;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Docs Page */
+        .docs-container {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 30px;
+        }
+
+        .docs-nav {
+            background: var(--gray);
+            border-radius: 10px;
+            padding: 20px;
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+
+        .docs-nav h3 {
+            color: var(--secondary);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--gray-lighter);
+        }
+
+        .docs-nav ul {
+            list-style: none;
+        }
+
+        .docs-nav li {
+            margin-bottom: 10px;
+        }
+
+        .docs-nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            display: block;
+            padding: 8px 12px;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+
+        .docs-nav a:hover {
+            background: var(--gray-lighter);
+        }
+
+        .docs-nav a.active {
+            background: var(--primary-dark);
+            color: white;
+        }
+
+        .docs-content {
+            background: var(--gray);
+            border-radius: 10px;
+            padding: 30px;
+        }
+
+        .docs-section {
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--gray-lighter);
+        }
+
+        .docs-section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .docs-section h3 {
+            color: var(--secondary);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--gray-lighter);
+        }
+
+        .docs-section h4 {
+            color: var(--light);
+            font-size: 1.4rem;
+            margin: 25px 0 15px;
+        }
+
+        .docs-section p {
+            margin-bottom: 15px;
+            line-height: 1.8;
+            color: var(--text-light);
+        }
+
+        .docs-section ul, .docs-section ol {
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+
+        .docs-section li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        .docs-section a {
+            color: var(--secondary);
+            text-decoration: none;
+        }
+
+        .docs-section a:hover {
+            text-decoration: underline;
+        }
+
+        .code-block {
+            background: var(--darker);
+            border-radius: 5px;
+            padding: 20px;
+            margin: 20px 0;
+            font-family: monospace;
+            color: var(--text-light);
+            overflow-x: auto;
+            line-height: 1.5;
+            border-left: 4px solid var(--primary);
+        }
+
+        .code-block pre {
+            white-space: pre-wrap;
+        }
+
+        .note-box {
+            background: rgba(52, 152, 219, 0.1);
+            border-left: 4px solid var(--secondary);
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 5px 5px 0;
+        }
+
+        .note-box p {
+            margin-bottom: 0;
+        }
+
+        .resources-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .resource-card {
+            background: var(--gray-light);
+            border-radius: 8px;
+            padding: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .resource-card:hover {
+            transform: translateY(-5px);
+            border: 1px solid var(--secondary);
+        }
+
+        .resource-card h5 {
+            color: var(--secondary);
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--darker);
+            padding: 60px 0 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            color: var(--secondary);
+            margin-bottom: 25px;
+            font-size: 1.3rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: #aaa;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--light);
+            transition: background 0.3s ease, transform 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            background: var(--secondary);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: #777;
+            font-size: 0.9rem;
+        }
+
+        /* Page Container */
+        .page-container {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .page-container.active {
+            display: block;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-image {
+                max-width: 80%;
+                margin: 0 auto;
+            }
+            
+            .docs-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .docs-nav {
+                position: relative;
+                top: 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+            
+            .menu-toggle {
+                display: block;
+                font-size: 1.5rem;
+                color: var(--light);
+                cursor: pointer;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-btns {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .download-steps {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .logo-text {
+                font-size: 1.5rem;
+            }
+            
+            .logo-iv {
+                font-size: 1.8rem;
+            }
+
+           .logo-x {
+                font-size: 1.8rem;
+            } 
+
+            .logo-MAROC {
+                font-size: 1.8rem;
+            } 
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+      <div class="container header-container">
+        <div class="logo">
+         <div class="logo-container">
+            <img src="https://i.top4top.io/p_3464yohfg1.png" alt="CitizenIV Logo" class="logo-image">
+         </div>
+        </div>
+            <nav>
+                <ul>
+                    <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#features" class="nav-link" data-page="features">Features</a></li>
+                    <li><a href="#download" class="nav-link" data-page="download">Download</a></li>
+                    <li><a href="#about" class="nav-link" data-page="about">About</a></li>
+                    <li><a href="#docs" class="nav-link" data-page="docs">Docs</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    </script>
+      <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+      <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+      <link href="https://c.top4top.io/p_3461lwan01.png" rel="shortcut icon" type="image/ico"/>
+      <meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+
+    <!-- Home Page -->
+    <section id="home-page" class="page-container active">
+        <div class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Experience GTA IV Like Never Before with <span>CitizenIV</span></h1>
+                    <p>The ultimate multiplayer mod for Grand Theft Auto IV. Join players in the most immersive Liberty City experience ever.</p>
+                    <div class="hero-btns">
+                        <a href="#download" class="download-btn nav-link" data-page="download">Download Now <i class="download-btn nav-link"></i></a>
+                        <a href="#features" class="download-btn btn-secondary nav-link" data-page="features">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="page-content">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Why Choose Server <span class="logo-MAROC">Maroc RP</span>?</h2>
+                    <p>Revolutionize GTA IV's multiplayer mode with RolePlay.</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-users feature-icon"></i>
+                        <h3>Massive Multiplayer</h3>
+                        <p>Support for dozens of players with enhanced networking by RDP.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <i class="fas fa-shield-alt feature-icon"></i>
+                        <h3>Advanced Security</h3>
+                        <p>State-of-the-art anti-cheat measures to ensure a fair gaming environment for all players.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <i class="fas fa-plug feature-icon"></i>
+                        <h3>Modding API</h3>
+                        <p>A scripting interface for creating custom game modes, vehicles, and gameplay features.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <i class="fas fa-sync-alt feature-icon"></i>
+                        <h3>Seamless Sync</h3>
+                        <p>Advanced synchronization for vehicles, pedestrians, and game world elements.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Page -->
+    <section id="features-page" class="page-container">
+        <div class="page-content">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Powerful Features For CitizenIV</h2>
+                    <p>CitizenIV adds a new dimension to GTA IV's multiplayer mode.</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-users feature-icon"></i>
+                        <h3>Massive Multiplayer</h3>
+                        <p>Support for dozens of players with the ability to open a server on Local Host.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <i class="fas fa-cogs feature-icon"></i>
+                        <h3>Advanced Physics</h3>
+                        <p>Create scripts and enhance vehicle physics and realistic puppet effects for an immersive experience.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <i class="fas fa-plug feature-icon"></i>
+                        <h3>Server List</h3>
+                        <p>Easy API to create custom game modes like IV Online, Co-op Missions, North State RPG, Shuto Racing ... </p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <i class="fas fa-sync-alt feature-icon"></i>
+                        <h3>Seamless Sync</h3>
+                        <p>You can now synchronize vehicles, pedestrians, and game world elements.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <i class="fas fa-server feature-icon"></i>
+                        <h3>Create a server</h3>
+                        <p>You can create your own server through a ready-made backup available on Discord called Red RP</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <i class="fas fa-headset feature-icon"></i>
+                        <h3>Voice Chat</h3>
+                        <p>Integrated proximity voice chat with exceptional sound quality and minimal latency.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Page -->
+    <section id="download-page" class="page-container">
+        <div class="page-content">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Download CitizenIV</h2>
+                <div class="download-version">
+                    <div class="version-header">
+                        <h3>CitizenIV v1.0.0</h3>
+                        <span>Latest Version</span>
+                    </div>
+                    <p><i class="fas fa-download"></i> Size: 66.87 MB</p>
+                    <p><i class="fas fa-calendar"></i> Release Date: 5/7/2023</p>
+                    
+                    <div style="margin-top: 20px; text-align: center;">
+                        <a href="https://www.up-4ever.net/sd0rmy3gljr3" class="download-btn">Click To Download<i class="download-btn nav-link"></i></a>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; color: var(--text-gray);">
+                    <p><i class="fas fa-info-circle"></i> Requires Grand Theft Auto IV  v1.0.7.0</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Page -->
+    <section id="about-page" class="page-container">
+        <div class="page-content">
+            <div class="container">
+                <div class="section-title">
+                    <h2>About CitizenIV</h2>
+                    <p>Transforming the Liberty City experience into a dynamic multiplayer world</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>CitizenIV is a revolutionary multiplayer modification for Grand Theft Auto IV, developed by a passionate team of modders and gaming enthusiasts. Our goal is to transform the Liberty City experience into a dynamic, living multiplayer world.</p>
+                        <p>Since our initial release in 2022, CitizenIV has grown to become the most popular multiplayer mod for GTA IV, and an active community of players worldwide.</p>
+                        <p>We've re-engineered the multiplayer experience from the ground up to support massive player counts while maintaining the authentic GTA IV feel.</p>
+                        <p>CitizenIV is completely free to use and will always remain an open platform for GTA IV enthusiasts.</p>
+                        <div style="margin-top: 30px;">
+                            <a href="#docs" class="download-btn nav-link" data-page="docs">Explore Docs</a>
+                        </div>
+                    </div>
+                    
+                    <div class="about-image">
+                        <img src="https://h.top4top.io/p_3464oe7ip1.png" alt="CitizenIV">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Docs Page -->
+    <section id="docs-page" class="page-container">
+        <div class="page-content">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Docs & Resources</h2>
+                    <p>Everything you need to get started with CitizenIV and make the most of your multiplayer experience</p>
+                </div>
+                
+                <div class="docs-container">
+                    <div class="docs-nav">
+                        <h3>Docs Sections</h3>
+                        <ul>
+                            <li><a href="#native-ref" class="active">Native Functions & References</a></li>
+                            <li><a href="#streaming-models">Streaming Car/Ped Models</a></li>
+                            <li><a href="#adding-vehicles">Adding New Vehicles</a></li>
+                            <li><a href="#custom-files">Streaming Custom Files</a></li>
+                            <li><a href="#frontend-replace">Replacing Frontend Files</a></li>
+                            <li><a href="#custom-maps">Adding Custom Maps</a></li>
+                            <li><a href="#resource-setup">Resource Setup</a></li>
+                            <li><a href="#Citizen-natives">CitizenIV Natives</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="docs-content">
+                        <!-- Native References -->
+                        <div class="docs-section" id="native-ref">
+                            <h3>Native Functions & References</h3>
+                            <p>Essential references for CitizenIV modding and scripting:</p>
+                            
+                            <div class="resources-grid">
+                                <div class="resource-card">
+                                    <h5>Native Functions</h5>
+                                    <p>Complete list of GTA IV native functions</p>
+                                    <a href="https://gtamods.com/wiki/List_of_native_functions_(GTA_IV)" target="_blank">View Reference</a>
+                                </div>
+                                
+                                <div class="resource-card">
+                                    <h5>Model Hashes</h5>
+                                    <p>Comprehensive list of model hashes</p>
+                                    <a href="https://gtamods.com/wiki/List_of_models_hashes" target="_blank">View Reference</a>
+                                </div>
+                                
+                                <div class="resource-card">
+                                    <h5>Weapons List</h5>
+                                    <p>Complete list of weapons in GTA IV</p>
+                                    <a href="https://gtamods.com/wiki/List_of_Weapons_(GTA4)" target="_blank">View Reference</a>
+                                </div>
+                                
+                                <div class="resource-card">
+                                    <h5>Key Codes</h5>
+                                    <p>Reference for keyboard key codes</p>
+                                    <a href="https://gtamods.com/wiki/Key_Codes_(GTA_IV)" target="_blank">View Reference</a>
+                                </div>
+                                
+                                <div class="resource-card">
+                                    <h5>Blips Reference</h5>
+                                    <p>Guide to map blips and markers</p>
+                                    <a href="http://public.sannybuilder.com/GTA4/blips/" target="_blank">View Reference</a>
+                                </div>
+                                
+                                <div class="resource-card">
+                                    <h5>Animations</h5>
+                                    <p>List of available animations</p>
+                                    <a href="https://gtamods.com/wiki/List_of_Animations_(GTA4)" target="_blank">View Reference</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Streaming Models -->
+                        <div class="docs-section" id="streaming-models">
+                            <h3>Streaming Car/Ped Models (Replacement)</h3>
+                            <p>To replace existing car or ped models:</p>
+                            
+                            <ol>
+                                <li>Go to resources folder of your server and create folder called [models] (with square brackets)</li>
+                                <li>Inside [models], create a folder for your models (e.g., vehicles, peds)</li>
+                                <li>In your folder, create:
+                                    <ul>
+                                        <li>A text file called __resource.lua (with two underscores)</li>
+                                        <li>A folder called stream</li>
+                                    </ul>
+                                </li>
+                                <li>Place your .wft/.wtd/.wdd files in the stream folder</li>
+                                <li>Open citmp-server.yml and add your resource to auto start list:
+                                    <div class="code-block">
+- vehicles
+- peds
+                                    </div>
+                                </li>
+                            </ol>
+                            
+                            <div class="note-box">
+                                <p><strong>Note:</strong> If your model changes don't appear in-game, delete everything in the cache/http-files folder and restart your server.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Adding Vehicles -->
+                        <div class="docs-section" id="adding-vehicles">
+                            <h3>Adding New Vehicles Over Existing Ones</h3>
+                            <p>To add new vehicles:</p>
+                            
+                            <ol>
+                                <li>Create a resource folder (e.g., "test")</li>
+                                <li>Inside, create:
+                                    <ul>
+                                        <li>__resource.lua</li>
+                                        <li>content.dat</li>
+                                        <li>setup.xml</li>
+                                        <li>handling.dat</li>
+                                        <li>vehicles.ide</li>
+                                        <li>stream folder for model files</li>
+                                    </ul>
+                                </li>
+                                <li>Setup.xml content:
+                                    <div class="code-block">
+&lt;?xml version="1.0"?&gt;
+&lt;ini&gt;
+    &lt;datfile&gt;content.dat&lt;/datfile&gt;
+&lt;/ini&gt;
+                                    </div>
+                                </li>
+                                <li>Handling.dat example:
+                                    <div class="code-block">
+AKUMA 250.0 10.0 85 0.0 -0.05 -0.10 0.0 5 0.26 1.0 150.0 0.62
+0.84 0.7 35.0 1.75 1.45 19.0 0.13 0.495 4.5 2.5 3.0 0.17 -0.15 0.0 0.5
+0.5 1.0 0.8 1.5 0.0 25000 440800 1 0
+! AKUMA 0.35 5.0 0.36 5.0 45.0 55.0 0.38 0.30
+-1.0 -2.5 35.0 -40.0 -15.0 20.0 5.0
+                                    </div>
+                                </li>
+                                <li>Vehicles.ide example:
+                                    <div class="code-block">
+caddy, caddy, car, CADDY, CADDY, VEH@VAN,
+NULL, 100, 999, 0.1400, 0.1400, 1.0, 2, 1.0, 0
+noboot+ext_script
+txdp
+vehshare_truck, vehshare
+end
+                                    </div>
+                                </li>
+                                <li>Content.dat configuration:
+                                    <div class="code-block">
+HANDLING resources:/test/handling.dat
+IDE resources:/test/vehicles.ide
+                                    </div>
+                                </li>
+                                <li>__resource.lua configuration:
+                                    <div class="code-block">
+files {
+    'handling.dat',
+    'vehicles.ide',
+    'content.dat',
+    'setup.xml'
+}
+                                    </div>
+                                </li>
+                                <li>Add resource to citmp-server.yml</li>
+                            </ol>
+                        </div>
+                        
+                        <!-- Streaming Custom Files -->
+                        <div class="docs-section" id="custom-files">
+                            <h3>Streaming Custom Files</h3>
+                            <p>To stream custom game files:</p>
+                            
+                            <ol>
+                                <li>Create a resource folder (e.g., "test")</li>
+                                <li>Create __resource.lua, content.dat, and setup.xml</li>
+                                <li>Place custom files in the folder</li>
+                                <li>Add files to __resource.lua:
+                                    <div class="code-block">
+files {
+    'handling.dat',
+    'vehicles.ide',
+    ...
+    'content.dat',
+    'setup.xml'
+}
+                                    </div>
+                                </li>
+                                <li>Specify files in content.dat using supported types:
+                                    <div class="code-block">
+HANDLING resources:/test/handling.dat
+                                    </div>
+                                </li>
+                                <li>Supported file types include:
+                                    <ul>
+                                        <li>ACTIONTABLE</li>
+                                        <li>ANIMGRP</li>
+                                        <li>CARCOLS</li>
+                                        <li>CARGRP</li>
+                                        <li>HANDLING</li>
+                                        <li>IDE</li>
+                                        <li>IPL</li>
+                                        <li>... and many more</li>
+                                    </ul>
+                                </li>
+                            </ol>
+                        </div>
+                        
+                        <!-- Frontend Replacement -->
+                        <div class="docs-section" id="frontend-replace">
+                            <h3>Replacing frontend_360.wtd</h3>
+                            <p>Special approach for replacing UI files:</p>
+                            
+                            <ol>
+                                <li>Create a resource folder (e.g., "test")</li>
+                                <li>Create __resource.lua, content.dat, and setup.xml</li>
+                                <li>In content.dat, specify:
+                                    <div class="code-block">
+FTXDFILE cache:/test/frontend_360.wtd
+                                    </div>
+                                </li>
+                                <li>Add resource to citmp-server.yml</li>
+                            </ol>
+                        </div>
+                        
+                        <!-- Custom Maps -->
+                        <div class="docs-section" id="custom-maps">
+                            <h3>Adding Custom Maps</h3>
+                            <p>To add custom maps to the default one:</p>
+                            
+                            <ol>
+                                <li>Create a resource folder (e.g., "testmap")</li>
+                                <li>Create __resource.lua, content.dat, and setup.xml</li>
+                                <li>Create a stream folder for map files</li>
+                                <li>Place map files:
+                                    <ul>
+                                        <li>Stream folder: .wtd, .wdr, .wbn, .wbd, *_stream.wpl</li>
+                                        <li>Main folder: .ide and .wpl files</li>
+                                    </ul>
+                                </li>
+                                <li>__resource.lua configuration:
+                                    <div class="code-block">
+files {
+    'ship_intro.ide',
+    'us_carrier.ide',
+    'wake_main.ide',
+    ...,
+    'content.dat',
+    'setup.xml'
+}
+                                    </div>
+                                </li>
+                                <li>Content.dat configuration:
+                                    <div class="code-block">
+IDE resources:/testmap/ship_intro.ide
+IPL resources:/testmap/ship_intro.wpl
+...
+                                    </div>
+                                </li>
+                            </ol>
+                        </div>
+                        
+                        <!-- Resource Setup -->
+                        <div class="docs-section" id="resource-setup">
+                            <h3>Resource Setup</h3>
+                            <p>Essential keywords for __resource.lua:</p>
+                            
+                            <h4>Client and Server Scripts</h4>
+                            <div class="code-block">
+-- Individual scripts
+client_script 'clientscript1.lua'
+client_script 'clientscript2.lua'
+server_script 'serverscript1.lua'
+
+-- Multiple scripts
+client_scripts {
+    'clientscript1.lua',
+    'clientscript2.lua'
+}
+server_scripts {
+    'serverscript1.lua',
+    'serverscript2.lua'
+}
+                            </div>
+                        </div>
+                        
+                        <!-- CitizenIV Natives -->
+                        <div class="docs-section" id="Citizen-natives">
+                            <h3>CitizenIV Native Functions</h3>
+                            
+                            <h4>Essential Native Functions</h4>
+                            <div class="code-block">
+-- Client: Change movement behavior
+SetNetworkWalkModeEnabled(boolean set)
+
+-- Server: Get player endpoint
+string GetPlayerEP(int playerId)
+
+-- Server: Get player ping
+int GetPlayerPing(int playerId)
+
+-- Create asynchronous thread
+CreateThread(function()
+    while true do
+        Wait(0)
+        -- Your code here
+    end
+end)
+
+-- Trigger server event from client
+TriggerServerEvent(string eventName, params)
+
+-- Trigger client event from server
+TriggerClientEvent(string eventName, int receiver, params)
+
+-- Print to in-game console
+Citizen.Trace(string message)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Social Media</h3>
+                    <div class="social-icons">
+                        <a href="https://discord.com/invite/bGg3AYQuEV"><i class="fab fa-discord"></i></a>
+                        <a href="https://www.youtube.com/@citizen_iv"><i class="fab fa-youtube"></i></a>
+                        <a href="https://github.com/search?q=citizeniv&type=repositories"><i class="fab fa-github"></i></a>
+                        <a href="https://discord.gg/3xKPRjt47n"><span class="logo-MAROC"><i class="fab fa-discord"></i></span></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://discord.gg/6WuXzQCxKm">Support CitizenIV</a></li>
+                        <li><a href="https://www.up-4ever.net/eqfom00o9wag">scripting Wiki</a></li>
+                        <li><a href="https://gtamods.com/wiki/CitizenMP:IV_Reloaded">CitizenMP:IV Wiki</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>IV Team</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://discord.gg/6WuXzQCxKm"><span style="color: red;">Founder IV</span><span style="color: rgb(182, 182, 182);"> : Vlados</span></a></li>
+                        <li><a href="https://discord.com/invite/bGg3AYQuEV"><span style="color: rgb(0, 26, 255);">Dev Web</span><span style="color: rgb(185, 185, 185);"> : Yassir</span></a></li>
+                        <li><a href="#"><span style="color: rgb(111, 0, 255);">Dev Server RP</span><span style="color: rgb(180, 180, 180);"> : Mo7arib & Yassir</span></a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 CitizenIV. All rights reserved. CitizenIV is a community modification and is not affiliated with Rockstar Games or Take-Two Interactive.</p>
+                <p>Grand Theft Auto IV and its logos are trademarks of Take-Two Interactive Software Inc.</p>
+                <p>Welcom To Server Maroc RP TOP 1 in THE WORD IV</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Page Navigation System
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Get target page
+                const targetPage = this.getAttribute('data-page');
+                
+                // Hide all pages
+                document.querySelectorAll('.page-container').forEach(page => {
+                    page.classList.remove('active');
+                });
+                
+                // Show target page
+                document.getElementById(`${targetPage}-page`).classList.add('active');
+                
+                // Update active nav item
+                document.querySelectorAll('.nav-link').forEach(navLink => {
+                    navLink.classList.remove('active');
+                });
+                this.classList.add('active');
+                
+                // Scroll to top
+                window.scrollTo(0, 0);
+            });
+        });
+
+        // Smooth scrolling for anchor links within pages
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            if (!anchor.classList.contains('nav-link')) {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 100,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            }
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.backgroundColor = 'rgba(10, 10, 10, 0.95)';
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.5)';
+            } else {
+                header.style.backgroundColor = 'rgba(10, 10, 10, 0.85)';
+                header.style.boxShadow = 'none';
+            }
+        });
+
+        // Highlight code blocks on click
+        document.querySelectorAll('.code-block').forEach(block => {
+            block.addEventListener('click', function() {
+                const range = document.createRange();
+                range.selectNodeContents(this);
+                const selection = window.getSelection();
+                selection.removeAllRanges();
+                selection.addRange(range);
+            });
+        });
+
+        // Docs navigation
+        document.querySelectorAll('.docs-nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 120,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Update active item
+                    document.querySelectorAll('.docs-nav a').forEach(item => {
+                        item.classList.remove('active');
+                    });
+                    this.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
